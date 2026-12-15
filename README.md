@@ -29,7 +29,7 @@ Busco aportar valor en proyectos y equipos dinámicos dentro de roles como:
 * **📊 [Marketección](https://main.d3gt1fbe43yjjh.amplifyapp.com/):** Aplicación web interactiva de diagnóstico de marketing en 11 pasos, desarrollada con React, TypeScript y Tailwind CSS, y desplegada en **AWS Amplify**.
 * **📚 [Bacatá](https://caliche008.github.io/bacata/):** Aplicación web progresiva (PWA) *offline-first* enfocada en historia, ciencias sociales y Cátedra de la Paz para entornos educativos rurales con baja conectividad.
 * **☁️ NexaCloud & Laboratorios AWS:** Implementación de arquitecturas serverless, pipelines de API REST e infraestructura práctica en la nube de Amazon Web Services.
-* **🌐 Portafolios Web:** [Portafolio Técnico y Proyectos](https://caliche008.github.io/portafolio/) | [Portafolio de Marketing Digital](https://caliche008.github.io/Portafolio-marketing/)
+* **🌐 Portafolios Web:** [Portafolio Técnico y Proyectos](https://caliche008.github.io/portafolio/) | [Portafolio de Marketing Digital](https://caliche008.github.io/portafolio-marketing/)
 
 ---
 
